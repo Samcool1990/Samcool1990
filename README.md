@@ -18,7 +18,7 @@
 ## 👨‍💻 `whoami`
 
 <p align="center">
-  <img src="./whoami.svg" alt="Terminal: Suman Pathak, Technical Architect and Senior Python Backend Engineer, 13+ years, Python FastAPI SQL AWS GenAI LLMOps Observability" width="860"/>
+  <img src="./whoami.svg" alt="Terminal: Suman Pathak, Technical Architect and Senior Python Backend Engineer, 14+ years, Python FastAPI SQL AWS GenAI LLMOps Observability" width="860"/>
 </p>
 
 <p align="center">
